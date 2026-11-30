@@ -1,0 +1,8 @@
+node_modules/
+out/
+public/sfx/*.wav
+public/master_audio.wav
+public/fonts/*.ttf
+public/basemap/land.geojson
+.remotion/
+.DS_Store

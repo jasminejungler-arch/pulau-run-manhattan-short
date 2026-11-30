@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90">
+  <!-- 1606 Kingdom of England / British Union Flag (accurate for 1620-1667) -->
+  <rect width="120" height="90" fill="#1B3C7A"/>
+  <path d="M 0 0 L 120 90 M 120 0 L 0 90" stroke="#F8F5EC" stroke-width="14"/>
+  <path d="M 60 0 L 60 90 M 0 45 L 120 45" stroke="#F8F5EC" stroke-width="24"/>
+  <path d="M 60 0 L 60 90 M 0 45 L 120 45" stroke="#C92828" stroke-width="14"/>
+</svg>

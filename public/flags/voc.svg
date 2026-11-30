@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90">
+  <!-- 17th-century Dutch VOC Statenvlag / Prinsenvlag -->
+  <rect width="120" height="30" y="0" fill="#D45A1A"/>
+  <rect width="120" height="30" y="30" fill="#F8F5EC"/>
+  <rect width="120" height="30" y="60" fill="#1F4A8A"/>
+  <text x="60" y="53" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="24" fill="#161616" letter-spacing="2">VOC</text>
+</svg>

@@ -1,0 +1,1752 @@
+{
+  "title": "Pulau Run vs Manhattan: Perjanjian Terbodoh dalam Sejarah? (1667)",
+  "fps": 30,
+  "durationSec": 104.64,
+  "voice": "voice.mp3",
+  "masterAudio": "master_audio.wav",
+  "voiceGain": 1.0,
+  "basemap": "basemap/borders.geojson",
+  "showCaptions": true,
+  "cast": {
+    "voc_gov": {
+      "name": "Gubernur VOC (Belanda)",
+      "costume": {
+        "skin": "#F3D3B8",
+        "coat": "#1D3557",
+        "vest": "#E8DFC8",
+        "sash": "#D45A1A",
+        "belt": "#2B1E18",
+        "cape": "#14253D",
+        "hat": "tricorne",
+        "hatColor": "#1A1A1A",
+        "plume": "#D45A1A",
+        "collar": "ruff",
+        "beard": "moustache",
+        "beardColor": "#5E4026",
+        "epaulets": true
+      }
+    },
+    "courthope": {
+      "name": "Kapten Nathaniel Courthope",
+      "costume": {
+        "skin": "#F2CEB2",
+        "coat": "#B82025",
+        "vest": "#F2E8D0",
+        "belt": "#2B1E18",
+        "cape": "#7A1418",
+        "hat": "tricorne",
+        "hatColor": "#1C1C1C",
+        "collar": "cravat",
+        "beard": "full",
+        "beardColor": "#4A321F",
+        "epaulets": true
+      }
+    },
+    "english_adm": {
+      "name": "Komandan Inggris",
+      "costume": {
+        "skin": "#F4D6BC",
+        "coat": "#9E1B20",
+        "vest": "#F4EBD0",
+        "sash": "#E8B838",
+        "belt": "#2B1E18",
+        "hat": "wig",
+        "hairColor": "#EAE6DD",
+        "collar": "cravat",
+        "epaulets": true
+      }
+    },
+    "banda_elder": {
+      "name": "Warga Kepulauan Banda",
+      "costume": {
+        "skin": "#B87E56",
+        "coat": "#2A6B4F",
+        "vest": "#D8A63A",
+        "sash": "#C92828",
+        "belt": "#4A2E16",
+        "hat": "turban",
+        "hatColor": "#B83B28",
+        "plume": "#E8B838",
+        "beard": "goatee",
+        "beardColor": "#1E1612"
+      }
+    },
+    "smuggler": {
+      "name": "Penyelundup Bibit",
+      "costume": {
+        "skin": "#EBC8AA",
+        "coat": "#2F3640",
+        "vest": "#57606F",
+        "belt": "#1A1A1A",
+        "cape": "#1E2229",
+        "hat": "bicorne",
+        "hatColor": "#1E2229",
+        "collar": "cravat",
+        "beard": "moustache",
+        "beardColor": "#3A281A"
+      }
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.47,
+      "mode": "scene",
+      "env": "treaty_hall",
+      "year": "1667",
+      "dateBadge": "BREDA · 1667",
+      "ambience": "court",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.27,
+          "y": 0.72,
+          "face": "right",
+          "pose": "give",
+          "expr": "smug",
+          "hold": "scroll",
+          "enter": 0.15,
+          "size": 1.02,
+          "bubble": {
+            "text": "SETUJU!",
+            "t": 1.4,
+            "style": "speech",
+            "dur": 2.4
+          }
+        },
+        {
+          "id": "english_adm",
+          "x": 0.73,
+          "y": 0.72,
+          "face": "left",
+          "pose": "cheer",
+          "expr": "grin",
+          "hold": "scroll",
+          "enter": 0.25,
+          "size": 1.02,
+          "bubble": {
+            "text": "DEAL!",
+            "t": 2.2,
+            "style": "speech",
+            "dur": 2.2
+          }
+        }
+      ],
+      "note": "Cold open: 1667 Belanda menandatangani perjanjian yang ditertawakan sejarawan"
+    },
+    {
+      "start": 4.47,
+      "end": 7.15,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "MANHATTAN · NEW YORK",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          -74.0,
+          40.5
+        ],
+        "zoom": 6.0,
+        "move": 0.9,
+        "drift": 0.04
+      },
+      "highlights": [
+        {
+          "match": [
+            "New Amsterdam"
+          ],
+          "by": "NAME",
+          "fill": "#D45A1A",
+          "label": "Manhattan",
+          "flag": "nl1667",
+          "labelAt": [
+            -74.0,
+            46.5
+          ],
+          "t": 0.2
+        }
+      ],
+      "pins": [
+        {
+          "at": [
+            -74.0,
+            40.71
+          ],
+          "label": "New York",
+          "icon": "skyline",
+          "t": 0.5,
+          "labelSide": "right"
+        }
+      ],
+      "characters": [
+        {
+          "id": "voc_gov",
+          "at": [
+            -83.5,
+            40.0
+          ],
+          "face": "right",
+          "pose": "shrug",
+          "expr": "smile",
+          "enter": 0.35,
+          "size": 1.0
+        }
+      ],
+      "note": "Belanda melepas Manhattan, pusat kota New York"
+    },
+    {
+      "start": 7.15,
+      "end": 10.91,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "PULAU RUN · MALUKU",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          129.7,
+          -4.5
+        ],
+        "zoom": 12.5,
+        "move": 1.1,
+        "drift": 0.05
+      },
+      "highlights": [
+        {
+          "match": [
+            "Dutch East Indies"
+          ],
+          "by": "NAME",
+          "fill": "#2A6B4F",
+          "t": 0.2
+        }
+      ],
+      "pins": [
+        {
+          "at": [
+            129.68,
+            -4.55
+          ],
+          "label": "Pulau Run",
+          "icon": "nutmeg",
+          "t": 0.6,
+          "labelSide": "right"
+        }
+      ],
+      "callout": {
+        "text": "LEBAR CUMA 1 KM!",
+        "at": [
+          129.68,
+          -4.55
+        ],
+        "dy": -190,
+        "t": 1.6
+      },
+      "note": "Demi pulau mungil di Maluku (Pulau Run) yang lebarnya cuma 1 km"
+    },
+    {
+      "start": 10.91,
+      "end": 15.65,
+      "mode": "scene",
+      "env": "banda_island",
+      "dateBadge": "RAHASIA KEPULAUAN BANDA",
+      "ambience": "jungle",
+      "characters": [
+        {
+          "id": "banda_elder",
+          "x": 0.27,
+          "y": 0.72,
+          "face": "right",
+          "pose": "give",
+          "expr": "smile",
+          "hold": "nutmeg",
+          "enter": 0.15,
+          "size": 1.02,
+          "bubble": {
+            "text": "INI JAWABANNYA!",
+            "t": 2.4,
+            "style": "speech",
+            "dur": 2.4
+          }
+        },
+        {
+          "id": "voc_gov",
+          "x": 0.73,
+          "y": 0.72,
+          "face": "left",
+          "pose": "shock",
+          "expr": "jawdrop",
+          "enter": 0.25,
+          "size": 1.02
+        }
+      ],
+      "props": [
+        {
+          "icon": "nutmeg",
+          "x": 0.5,
+          "y": 0.44,
+          "t": 1.6,
+          "size": 1.25
+        }
+      ],
+      "note": "Kenapa pulau sekecil itu begitu berharga? Jawabannya ada di dapurmu: pala"
+    },
+    {
+      "start": 15.65,
+      "end": 17.44,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "MASALAH 1 · PALA",
+      "ambience": "jungle",
+      "camera": {
+        "center": [
+          129.5,
+          -4.5
+        ],
+        "zoom": 13.0,
+        "move": 0.8,
+        "drift": 0.04
+      },
+      "highlights": [
+        {
+          "match": [
+            "Dutch East Indies"
+          ],
+          "by": "NAME",
+          "fill": "#2A6B4F",
+          "label": "Kepulauan Banda",
+          "flag": "banda",
+          "labelAt": [
+            129.5,
+            -0.8
+          ],
+          "t": 0.15
+        }
+      ],
+      "props": [
+        {
+          "icon": "nutmeg",
+          "at": [
+            129.68,
+            -4.55
+          ],
+          "t": 0.2,
+          "size": 1.45
+        }
+      ],
+      "note": "Masalah pertama: pala — rempah paling diburu di dunia"
+    },
+    {
+      "start": 17.44,
+      "end": 20.57,
+      "mode": "map",
+      "dateBadge": "KEPULAUAN BANDA · MALUKU",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          126.5,
+          -4.2
+        ],
+        "zoom": 7.8,
+        "move": 0.9,
+        "drift": 0.04
+      },
+      "pins": [
+        {
+          "at": [
+            129.9,
+            -4.55
+          ],
+          "label": "Banda",
+          "icon": "nutmeg",
+          "t": 0.4,
+          "labelSide": "right"
+        }
+      ],
+      "characters": [
+        {
+          "id": "banda_elder",
+          "at": [
+            120.5,
+            -4.5
+          ],
+          "face": "right",
+          "pose": "point",
+          "expr": "smile",
+          "hold": "nutmeg",
+          "enter": 0.3,
+          "size": 1.05
+        }
+      ],
+      "callout": {
+        "text": "SATU-SATUNYA DI DUNIA",
+        "at": [
+          129.9,
+          -4.55
+        ],
+        "dy": 160,
+        "t": 1.1
+      },
+      "note": "Pala saat itu hanya dikenal tumbuh di Kepulauan Banda",
+      "clearHighlights": true,
+      "highlights": [
+        {
+          "match": [
+            "Dutch East Indies"
+          ],
+          "by": "NAME",
+          "fill": "#2A6B4F",
+          "t": 0.0
+        }
+      ]
+    },
+    {
+      "start": 20.57,
+      "end": 26.65,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "JALUR REMPAH KE EROPA",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          66.0,
+          22.0
+        ],
+        "zoom": 1.75,
+        "move": 1.1,
+        "drift": 0.04
+      },
+      "highlights": [
+        {
+          "match": [
+            "Dutch Republic"
+          ],
+          "by": "NAME",
+          "fill": "#D45A1A",
+          "label": "Eropa",
+          "flag": "nl1667",
+          "labelAt": [
+            12.0,
+            56.0
+          ],
+          "t": 0.4
+        },
+        {
+          "match": [
+            "Dutch East Indies"
+          ],
+          "by": "NAME",
+          "fill": "#2A6B4F",
+          "t": 0.1
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            129.7,
+            -4.5
+          ],
+          "to": [
+            4.9,
+            52.3
+          ],
+          "via": [
+            66.0,
+            8.0
+          ],
+          "kind": "ship",
+          "t0": 0.5,
+          "t1": 4.2,
+          "sailFlag": "voc",
+          "count": 3,
+          "color": "#E8B838"
+        }
+      ],
+      "props": [
+        {
+          "icon": "coins",
+          "at": [
+            22.0,
+            44.0
+          ],
+          "t": 1.8,
+          "size": 1.25
+        },
+        {
+          "icon": "chest",
+          "at": [
+            34.0,
+            34.0
+          ],
+          "t": 3.4,
+          "size": 1.1
+        }
+      ],
+      "callout": {
+        "text": "100x LIPAT DI EROPA!",
+        "at": [
+          66.0,
+          12.0
+        ],
+        "dy": 150,
+        "t": 2.0
+      },
+      "note": "Harga pala di Eropa ratusan kali lipat; siapa menguasai pala, menguasai kekayaan"
+    },
+    {
+      "start": 26.65,
+      "end": 31.66,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "MASALAH 2 · PULAU RUN",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          129.5,
+          -4.5
+        ],
+        "zoom": 13.0,
+        "move": 1.0,
+        "drift": 0.04
+      },
+      "highlights": [
+        {
+          "match": [
+            "Dutch East Indies"
+          ],
+          "by": "NAME",
+          "fill": "#2A6B4F",
+          "t": 0.0
+        }
+      ],
+      "pins": [
+        {
+          "at": [
+            129.68,
+            -4.55
+          ],
+          "label": "Pulau Run",
+          "icon": "nutmeg",
+          "t": 0.6,
+          "labelSide": "bottom"
+        }
+      ],
+      "characters": [
+        {
+          "id": "courthope",
+          "at": [
+            125.0,
+            -4.3
+          ],
+          "face": "right",
+          "pose": "cheer",
+          "expr": "smug",
+          "hold": "flag",
+          "holdFlag": "england1660",
+          "enter": 1.4,
+          "size": 1.08,
+          "bubble": {
+            "text": "MILIK INGGRIS!",
+            "t": 2.2,
+            "style": "speech",
+            "dur": 2.5
+          }
+        }
+      ],
+      "note": "Masalah kedua: Pulau Run, pulau pala terkecil, masih dipegang Inggris"
+    },
+    {
+      "start": 31.66,
+      "end": 35.77,
+      "mode": "scene",
+      "env": "banda_island",
+      "dateBadge": "VOC VS INGGRIS",
+      "ambience": "jungle",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.27,
+          "y": 0.72,
+          "face": "right",
+          "pose": "point",
+          "expr": "angry",
+          "hold": "sword",
+          "enter": 0.1,
+          "size": 1.04,
+          "bubble": {
+            "text": "MONOPOLI VOC!",
+            "t": 0.5,
+            "style": "speech",
+            "dur": 2.0
+          }
+        },
+        {
+          "id": "courthope",
+          "x": 0.73,
+          "y": 0.72,
+          "face": "left",
+          "pose": "fight",
+          "expr": "angry",
+          "hold": "musket",
+          "enter": 0.2,
+          "size": 1.04,
+          "bubble": {
+            "text": "TIDAK PERGI!",
+            "t": 2.1,
+            "style": "speech",
+            "dur": 2.1
+          }
+        }
+      ],
+      "note": "Belanda lewat VOC menuntut monopoli penuh, Inggris menolak pergi"
+    },
+    {
+      "start": 35.77,
+      "end": 40.43,
+      "mode": "map",
+      "dateBadge": "PENGEPUNGAN · 1616–1620",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          129.5,
+          -4.5
+        ],
+        "zoom": 14.0,
+        "move": 0.9,
+        "drift": 0.04
+      },
+      "pins": [
+        {
+          "at": [
+            129.68,
+            -4.55
+          ],
+          "label": "Pulau Run",
+          "icon": "castle",
+          "t": 0.3,
+          "labelSide": "bottom"
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            125.5,
+            -2.5
+          ],
+          "to": [
+            129.1,
+            -4.3
+          ],
+          "kind": "attack",
+          "t0": 1.2,
+          "t1": 3.5,
+          "color": "#D45A1A"
+        },
+        {
+          "from": [
+            133.2,
+            -2.5
+          ],
+          "to": [
+            130.3,
+            -4.3
+          ],
+          "kind": "attack",
+          "t0": 1.6,
+          "t1": 3.8,
+          "color": "#D45A1A"
+        }
+      ],
+      "characters": [
+        {
+          "id": "courthope",
+          "at": [
+            133.5,
+            -4.8
+          ],
+          "face": "left",
+          "pose": "hold",
+          "expr": "worried",
+          "hold": "musket",
+          "enter": 0.25,
+          "size": 1.05,
+          "bubble": {
+            "text": "BERTAHAN!",
+            "t": 2.0,
+            "style": "speech",
+            "dur": 2.4
+          }
+        }
+      ],
+      "callout": {
+        "text": "4 TAHUN DIKEPUNG",
+        "at": [
+          129.5,
+          -7.8
+        ],
+        "dy": 140,
+        "t": 2.2
+      },
+      "note": "Kapten Nathaniel Courthope bertahan hampir 4 tahun di Pulau Run"
+    },
+    {
+      "start": 40.43,
+      "end": 44.72,
+      "mode": "scene",
+      "env": "battlefield",
+      "year": "1620",
+      "dateBadge": "PENYERGAPAN · 1620",
+      "ambience": "battle",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.27,
+          "y": 0.72,
+          "face": "right",
+          "pose": "fight",
+          "expr": "angry",
+          "hold": "sword",
+          "enter": 0.1,
+          "size": 1.04
+        },
+        {
+          "id": "courthope",
+          "x": 0.72,
+          "y": 0.72,
+          "face": "left",
+          "pose": "sad",
+          "expr": "worried",
+          "hold": "musket",
+          "enter": 0.1,
+          "size": 1.04,
+          "poseAt": [
+            {
+              "t": 2.1,
+              "expr": "dead"
+            }
+          ],
+          "fall": 2.2
+        }
+      ],
+      "props": [
+        {
+          "icon": "battle",
+          "x": 0.5,
+          "y": 0.5,
+          "t": 1.7,
+          "size": 1.2
+        },
+        {
+          "icon": "skull",
+          "x": 0.72,
+          "y": 0.36,
+          "t": 2.6,
+          "size": 0.95
+        }
+      ],
+      "note": "Courthope dikepung, kelaparan, dan tewas dalam penyergapan pada 1620"
+    },
+    {
+      "start": 44.72,
+      "end": 49.01,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "MASALAH 3 · PERANG LAUT",
+      "ambience": "battle",
+      "camera": {
+        "center": [
+          1.5,
+          52.8
+        ],
+        "zoom": 8.0,
+        "move": 1.0,
+        "drift": 0.04,
+        "shake": 5
+      },
+      "highlights": [
+        {
+          "match": [
+            "England and Ireland"
+          ],
+          "by": "NAME",
+          "fill": "#C92828",
+          "label": "Inggris",
+          "flag": "england1660",
+          "labelAt": [
+            -5.2,
+            54.5
+          ],
+          "t": 0.25
+        },
+        {
+          "match": [
+            "Dutch Republic"
+          ],
+          "by": "NAME",
+          "fill": "#D45A1A",
+          "label": "Belanda",
+          "flag": "nl1667",
+          "labelAt": [
+            7.5,
+            54.5
+          ],
+          "t": 0.35
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            0.5,
+            51.8
+          ],
+          "to": [
+            3.5,
+            52.2
+          ],
+          "kind": "attack",
+          "t0": 1.1,
+          "t1": 2.8,
+          "color": "#C92828"
+        },
+        {
+          "from": [
+            4.5,
+            52.5
+          ],
+          "to": [
+            1.5,
+            52.2
+          ],
+          "kind": "attack",
+          "t0": 1.4,
+          "t1": 3.0,
+          "color": "#D45A1A"
+        }
+      ],
+      "props": [
+        {
+          "icon": "battle",
+          "at": [
+            2.2,
+            52.2
+          ],
+          "t": 2.2,
+          "size": 1.25
+        },
+        {
+          "icon": "cannon",
+          "at": [
+            2.2,
+            50.0
+          ],
+          "t": 2.5,
+          "size": 0.95
+        }
+      ],
+      "note": "Masalah ketiga: perang laut terus meletus antara Inggris dan Belanda"
+    },
+    {
+      "start": 49.01,
+      "end": 54.11,
+      "mode": "map",
+      "clearHighlights": true,
+      "year": "1664",
+      "dateBadge": "NEW AMSTERDAM · 1664",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          -72.5,
+          40.5
+        ],
+        "zoom": 6.5,
+        "move": 1.1,
+        "drift": 0.04,
+        "shake": 4
+      },
+      "highlights": [
+        {
+          "match": [
+            "New Amsterdam"
+          ],
+          "by": "NAME",
+          "fill": "#D45A1A",
+          "label": "New Amsterdam",
+          "flag": "nl1667",
+          "labelAt": [
+            -78.5,
+            48.5
+          ],
+          "t": 0.2
+        },
+        {
+          "match": [
+            "Virginia",
+            "Massachusetts Bay"
+          ],
+          "by": "NAME",
+          "fill": "#C92828",
+          "t": 0.1
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            -62.0,
+            39.5
+          ],
+          "to": [
+            -73.5,
+            40.7
+          ],
+          "kind": "ship",
+          "t0": 0.9,
+          "t1": 3.8,
+          "sailFlag": "england1660",
+          "count": 4,
+          "color": "#C92828"
+        }
+      ],
+      "pins": [
+        {
+          "at": [
+            -74.0,
+            40.71
+          ],
+          "icon": "city",
+          "t": 0.4
+        }
+      ],
+      "characters": [
+        {
+          "id": "english_adm",
+          "at": [
+            -61.0,
+            42.0
+          ],
+          "face": "left",
+          "pose": "point",
+          "expr": "smug",
+          "hold": "sword",
+          "enter": 1.2,
+          "size": 1.05,
+          "bubble": {
+            "text": "REBUT!",
+            "t": 2.1,
+            "style": "speech",
+            "dur": 2.5
+          }
+        }
+      ],
+      "note": "1664: Inggris membalas dengan merebut New Amsterdam di Amerika"
+    },
+    {
+      "start": 54.11,
+      "end": 57.24,
+      "mode": "scene",
+      "env": "manhattan_colonial",
+      "dateBadge": "NEW AMSTERDAM → NEW YORK",
+      "ambience": "wind",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.26,
+          "y": 0.72,
+          "face": "right",
+          "pose": "shock",
+          "expr": "jawdrop",
+          "enter": 0.1,
+          "size": 1.04,
+          "bubble": {
+            "text": "KOTAKU?!",
+            "t": 0.7,
+            "style": "speech",
+            "dur": 2.2
+          }
+        },
+        {
+          "id": "english_adm",
+          "x": 0.72,
+          "y": 0.72,
+          "face": "right",
+          "pose": "cheer",
+          "expr": "grin",
+          "hold": "flag",
+          "holdFlag": "england1660",
+          "enter": 0.15,
+          "size": 1.04,
+          "bubble": {
+            "text": "NEW YORK!",
+            "t": 1.2,
+            "style": "speech",
+            "dur": 2.0
+          }
+        }
+      ],
+      "note": "New Amsterdam langsung diganti namanya menjadi New York oleh Inggris"
+    },
+    {
+      "start": 57.24,
+      "end": 61.89,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "BELANDA TERJEBAK",
+      "ambience": "wind",
+      "camera": {
+        "center": [
+          26.0,
+          22.0
+        ],
+        "zoom": 1.35,
+        "move": 1.0,
+        "drift": 0.03
+      },
+      "highlights": [
+        {
+          "match": [
+            "New Amsterdam"
+          ],
+          "by": "NAME",
+          "fill": "#C92828",
+          "label": "Manhattan",
+          "flag": "england1660",
+          "labelAt": [
+            -68.0,
+            44.0
+          ],
+          "t": 0.4
+        },
+        {
+          "match": [
+            "Dutch East Indies"
+          ],
+          "by": "NAME",
+          "fill": "#2A6B4F",
+          "label": "Run",
+          "flag": "england1660",
+          "labelAt": [
+            126.0,
+            -5.0
+          ],
+          "t": 1.5
+        }
+      ],
+      "characters": [
+        {
+          "id": "voc_gov",
+          "at": [
+            18.0,
+            30.0
+          ],
+          "face": "front",
+          "pose": "shrug",
+          "expr": "worried",
+          "enter": 0.3,
+          "size": 1.08,
+          "bubble": {
+            "text": "TERJEBAK!",
+            "t": 0.8,
+            "style": "speech",
+            "dur": 3.0
+          }
+        }
+      ],
+      "note": "Belanda terjebak: Manhattan sudah hilang, Pulau Run masih diklaim Inggris"
+    },
+    {
+      "start": 61.89,
+      "end": 67.79,
+      "mode": "scene",
+      "env": "treaty_hall",
+      "dateBadge": "PERJANJIAN BREDA · 1667",
+      "ambience": "court",
+      "characters": [
+        {
+          "id": "english_adm",
+          "x": 0.27,
+          "y": 0.72,
+          "face": "right",
+          "pose": "hold",
+          "expr": "grin",
+          "hold": "map",
+          "enter": 0.1,
+          "size": 1.04,
+          "bubble": {
+            "text": "MANHATTAN!",
+            "t": 2.4,
+            "style": "speech",
+            "dur": 2.8
+          }
+        },
+        {
+          "id": "voc_gov",
+          "x": 0.73,
+          "y": 0.72,
+          "face": "left",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "nutmeg",
+          "enter": 0.15,
+          "size": 1.04,
+          "bubble": {
+            "text": "PULAU RUN!",
+            "t": 3.6,
+            "style": "speech",
+            "dur": 2.4
+          }
+        }
+      ],
+      "props": [
+        {
+          "icon": "treaty",
+          "x": 0.5,
+          "y": 0.44,
+          "t": 0.8,
+          "size": 1.1
+        }
+      ],
+      "note": "Perjanjian Breda 1667: Inggris menyimpan Manhattan, Belanda mendapatkan Pulau Run"
+    },
+    {
+      "start": 67.79,
+      "end": 73.34,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "FAKTA PERJANJIAN BREDA",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          -35.0,
+          44.0
+        ],
+        "zoom": 2.45,
+        "move": 1.0,
+        "drift": 0.04
+      },
+      "highlights": [
+        {
+          "match": [
+            "Dutch Republic"
+          ],
+          "by": "NAME",
+          "fill": "#D45A1A",
+          "label": "Breda",
+          "flag": "nl1667",
+          "labelAt": [
+            12.0,
+            56.0
+          ],
+          "t": 0.2
+        },
+        {
+          "match": [
+            "New Amsterdam"
+          ],
+          "by": "NAME",
+          "fill": "#C92828",
+          "label": "New York",
+          "flag": "england1660",
+          "labelAt": [
+            -74.0,
+            46.5
+          ],
+          "t": 0.4
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            4.8,
+            51.6
+          ],
+          "to": [
+            -74.0,
+            40.7
+          ],
+          "via": [
+            -35.0,
+            53.0
+          ],
+          "kind": "trade",
+          "t0": 0.6,
+          "t1": 3.8,
+          "color": "#F2C230"
+        }
+      ],
+      "callout": {
+        "text": "SUDAH LEPAS SEJAK 1664",
+        "at": [
+          -35.0,
+          36.0
+        ],
+        "dy": 110,
+        "t": 1.8
+      },
+      "note": "Bukan tukar-menukar murni: Manhattan sudah jatuh 3 tahun sebelumnya"
+    },
+    {
+      "start": 73.34,
+      "end": 75.84,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "BELANDA MERASA MENANG",
+      "ambience": "wind",
+      "camera": {
+        "center": [
+          5.2,
+          52.0
+        ],
+        "zoom": 10.5,
+        "move": 0.9,
+        "drift": 0.04
+      },
+      "highlights": [
+        {
+          "match": [
+            "Dutch Republic"
+          ],
+          "by": "NAME",
+          "fill": "#D45A1A",
+          "label": "Belanda",
+          "flag": "nl1667",
+          "labelAt": [
+            10.8,
+            57.0
+          ],
+          "t": 0.15
+        }
+      ],
+      "characters": [
+        {
+          "id": "voc_gov",
+          "at": [
+            0.2,
+            51.6
+          ],
+          "face": "right",
+          "pose": "cheer",
+          "expr": "grin",
+          "hold": "nutmeg",
+          "enter": 0.2,
+          "size": 1.12,
+          "bubble": {
+            "text": "MENANG BESAR!",
+            "t": 0.5,
+            "style": "speech",
+            "dur": 2.0
+          }
+        }
+      ],
+      "props": [
+        {
+          "icon": "coins",
+          "at": [
+            9.5,
+            51.4
+          ],
+          "t": 0.4,
+          "size": 1.3
+        }
+      ],
+      "note": "Di mata Belanda saat itu, mereka merasa menang besar"
+    },
+    {
+      "start": 75.84,
+      "end": 81.83,
+      "mode": "scene",
+      "env": "banda_island",
+      "dateBadge": "MASALAH 4 · IRONI MONOPOLI",
+      "ambience": "jungle",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.28,
+          "y": 0.72,
+          "face": "right",
+          "pose": "fight",
+          "expr": "angry",
+          "hold": "axe",
+          "enter": 0.1,
+          "size": 1.04,
+          "bubble": {
+            "text": "TEBANG SEMUA!",
+            "t": 2.2,
+            "style": "speech",
+            "dur": 3.0
+          }
+        },
+        {
+          "id": "banda_elder",
+          "x": 0.76,
+          "y": 0.72,
+          "face": "left",
+          "pose": "sad",
+          "expr": "shock",
+          "enter": 0.2,
+          "size": 1.02
+        }
+      ],
+      "props": [
+        {
+          "icon": "stump",
+          "x": 0.52,
+          "y": 0.67,
+          "t": 2.4,
+          "size": 1.1
+        }
+      ],
+      "note": "Masalah keempat: demi monopoli, VOC justru menebangi pohon pala di Pulau Run"
+    },
+    {
+      "start": 81.83,
+      "end": 88.54,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "PENYELUNDUPAN · ABAD KE-18",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          92.0,
+          -9.0
+        ],
+        "zoom": 2.6,
+        "move": 1.0,
+        "drift": 0.04
+      },
+      "highlights": [
+        {
+          "match": [
+            "Dutch East Indies"
+          ],
+          "by": "NAME",
+          "fill": "#2A6B4F",
+          "t": 0.0
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            129.7,
+            -4.5
+          ],
+          "to": [
+            57.5,
+            -20.2
+          ],
+          "via": [
+            94.0,
+            -16.0
+          ],
+          "kind": "trade",
+          "t0": 1.6,
+          "t1": 5.2,
+          "color": "#4CB038"
+        },
+        {
+          "from": [
+            129.7,
+            -4.5
+          ],
+          "to": [
+            80.7,
+            7.8
+          ],
+          "via": [
+            104.0,
+            4.0
+          ],
+          "kind": "trade",
+          "t0": 2.0,
+          "t1": 5.4,
+          "color": "#4CB038"
+        }
+      ],
+      "pins": [
+        {
+          "at": [
+            129.7,
+            -4.5
+          ],
+          "label": "Banda",
+          "icon": "nutmeg",
+          "t": 0.3,
+          "labelSide": "top"
+        },
+        {
+          "at": [
+            57.5,
+            -20.2
+          ],
+          "label": "Mauritius",
+          "icon": "sprout",
+          "t": 4.0,
+          "labelSide": "bottom"
+        }
+      ],
+      "characters": [
+        {
+          "id": "smuggler",
+          "at": [
+            90.0,
+            2.0
+          ],
+          "face": "left",
+          "pose": "hold",
+          "expr": "smug",
+          "hold": "sprout",
+          "enter": 1.5,
+          "size": 1.05,
+          "bubble": {
+            "text": "HEHE...",
+            "t": 2.4,
+            "style": "speech",
+            "dur": 2.6
+          }
+        }
+      ],
+      "callout": {
+        "text": "HARGA PALA JATUH!",
+        "at": [
+          114.0,
+          -25.0
+        ],
+        "dy": 90,
+        "t": 4.8
+      },
+      "note": "Abad ke-18: bibit pala diselundupkan keluar dari Banda, monopoli bocor & harga jatuh"
+    },
+    {
+      "start": 88.54,
+      "end": 92.12,
+      "mode": "map",
+      "clearHighlights": true,
+      "dateBadge": "PULAU RUN KINI",
+      "ambience": "ocean",
+      "camera": {
+        "center": [
+          129.68,
+          -4.55
+        ],
+        "zoom": 14.0,
+        "move": 1.0,
+        "drift": 0.04
+      },
+      "pins": [
+        {
+          "at": [
+            129.68,
+            -4.55
+          ],
+          "label": "Pulau Run",
+          "icon": "tree",
+          "t": 0.3,
+          "labelSide": "bottom"
+        }
+      ],
+      "props": [
+        {
+          "icon": "question",
+          "at": [
+            133.2,
+            -4.5
+          ],
+          "t": 1.4,
+          "size": 1.25
+        }
+      ],
+      "note": "Pulau Run yang dulu diperebutkan berdarah-darah kini nyaris tak dikenal"
+    },
+    {
+      "start": 92.12,
+      "end": 95.7,
+      "mode": "scene",
+      "env": "manhattan_modern",
+      "dateBadge": "MANHATTAN · PUSAT DUNIA",
+      "ambience": "city",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.5,
+          "y": 0.72,
+          "face": "front",
+          "pose": "shock",
+          "expr": "jawdrop",
+          "enter": 0.2,
+          "size": 1.08,
+          "bubble": {
+            "text": "APA?!",
+            "t": 1.0,
+            "style": "speech",
+            "dur": 2.6
+          }
+        }
+      ],
+      "props": [
+        {
+          "icon": "coins",
+          "x": 0.2,
+          "y": 0.68,
+          "t": 0.6,
+          "size": 1.0
+        },
+        {
+          "icon": "coins",
+          "x": 0.8,
+          "y": 0.68,
+          "t": 0.8,
+          "size": 1.0
+        }
+      ],
+      "note": "Sementara Manhattan tumbuh menjadi pusat keuangan dunia"
+    },
+    {
+      "start": 95.7,
+      "end": 99.72,
+      "mode": "scene",
+      "env": "dark_banda",
+      "dateBadge": "SISI KELAM BANDA",
+      "ambience": "storm",
+      "characters": [
+        {
+          "id": "banda_elder",
+          "x": 0.5,
+          "y": 0.72,
+          "face": "front",
+          "pose": "sad",
+          "expr": "sad",
+          "enter": 0.15,
+          "size": 1.1
+        }
+      ],
+      "note": "Teaser kelam: yang terjadi di Banda setelahnya jauh lebih tragis"
+    },
+    {
+      "start": 99.72,
+      "end": 104.64,
+      "mode": "scene",
+      "env": "dark_banda",
+      "dateBadge": "MENURUTMU?",
+      "ambience": "storm",
+      "characters": [
+        {
+          "id": "voc_gov",
+          "x": 0.25,
+          "y": 0.72,
+          "face": "right",
+          "pose": "shrug",
+          "expr": "worried",
+          "enter": 0.1,
+          "size": 1.02,
+          "bubble": {
+            "text": "BELANDA?",
+            "t": 1.4,
+            "style": "speech",
+            "dur": 3.5
+          }
+        },
+        {
+          "id": "banda_elder",
+          "x": 0.75,
+          "y": 0.72,
+          "face": "left",
+          "pose": "sad",
+          "expr": "sad",
+          "enter": 0.1,
+          "size": 1.02,
+          "bubble": {
+            "text": "ORANG BANDA?",
+            "t": 2.4,
+            "style": "speech",
+            "dur": 3.0
+          }
+        }
+      ],
+      "props": [
+        {
+          "icon": "question",
+          "x": 0.5,
+          "y": 0.44,
+          "t": 0.5,
+          "size": 1.2
+        }
+      ],
+      "note": "Penutup interaktif: siapa yang paling rugi — Belanda atau orang Banda?"
+    }
+  ],
+  "words": [],
+  "sfx": [
+    {
+      "t": 0.27,
+      "file": "paper.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 4.65,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 7.33,
+      "file": "whoosh.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 8.5,
+      "file": "pop.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 12.34,
+      "file": "ding.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 12.7,
+      "file": "jawdrop.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 15.83,
+      "file": "gong.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 18.42,
+      "file": "pop.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 20.93,
+      "file": "waves.wav",
+      "gain": 0.45
+    },
+    {
+      "t": 22.36,
+      "file": "coins.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 27.01,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 28.08,
+      "file": "bounce.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 32.02,
+      "file": "sword_draw.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 36.85,
+      "file": "arrow.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 37.38,
+      "file": "war_drum.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 41.86,
+      "file": "clash.wav",
+      "gain": 0.65
+    },
+    {
+      "t": 42.48,
+      "file": "bell.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 45.08,
+      "file": "war_drum.wav",
+      "gain": 0.65
+    },
+    {
+      "t": 46.69,
+      "file": "boom.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 49.37,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 50.08,
+      "file": "waves.wav",
+      "gain": 0.45
+    },
+    {
+      "t": 54.73,
+      "file": "jawdrop.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 57.6,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 62.61,
+      "file": "paper.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 68.15,
+      "file": "chalk.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 73.7,
+      "file": "cheer.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 73.87,
+      "file": "coins.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 77.81,
+      "file": "clash.wav",
+      "gain": 0.6
+    },
+    {
+      "t": 83.35,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 86.22,
+      "file": "sad_trombone.wav",
+      "gain": 0.48
+    },
+    {
+      "t": 88.9,
+      "file": "whoosh.wav",
+      "gain": 0.5
+    },
+    {
+      "t": 92.66,
+      "file": "chime.wav",
+      "gain": 0.55
+    },
+    {
+      "t": 93.19,
+      "file": "jawdrop.wav",
+      "gain": 0.58
+    },
+    {
+      "t": 96.05,
+      "file": "gong.wav",
+      "gain": 0.65
+    },
+    {
+      "t": 100.17,
+      "file": "bell.wav",
+      "gain": 0.5
+    }
+  ]
+}
